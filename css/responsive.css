@@ -27,6 +27,10 @@
         padding: 12px;
     }
 
+    .nav-menu a.nav-cta {
+        margin-top: 6px;
+    }
+
     .about-content {
         grid-template-columns: 1fr;
     }
@@ -72,7 +76,8 @@
     .skills-grid,
     .services-grid,
     .marketing-grid,
-    .projects-grid {
+    .projects-grid,
+    .contact-options {
         grid-template-columns: 1fr;
     }
 
