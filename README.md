@@ -26,3 +26,5 @@ configure the host to serve `index.html` from the project root.
 - `css/responsive.css` - responsive and reduced-motion behavior
 - `js/main.js` - navigation and current-year behavior
 - `assets/images` - local portfolio images
+- `assets/documents/cv.html` - source for the printable CV
+- `assets/documents/odeyemi-oluwagbenga-stephen-cv.pdf` - downloadable CV

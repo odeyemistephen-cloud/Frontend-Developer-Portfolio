@@ -451,6 +451,44 @@ h3 {
 
 
 /*
+   PRACTICAL EXPERIENCE
+ */
+
+.experience {
+    background: var(--white);
+}
+
+.experience-card {
+    padding: 30px;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.experience-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.experience-list {
+    display: grid;
+    gap: 10px;
+    padding-left: 22px;
+    color: var(--muted);
+    list-style: disc;
+}
+
+.experience-technologies {
+    margin-top: 18px;
+    color: var(--muted);
+}
+
+
+/*
    10. PROJECTS SECTION
  */
 
@@ -538,6 +576,16 @@ h3 {
     margin-bottom: 10px;
     color: var(--dark);
     font-size: 0.95rem;
+}
+
+.project-highlights h4:not(:first-child) {
+    margin-top: 16px;
+}
+
+.project-highlights p {
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 0.9rem;
 }
 
 .project-highlights ul {
