@@ -1,30 +1,75 @@
 # Frontend Developer Portfolio
 
-A static, responsive portfolio for Odeyemi Oluwagbenga Stephen.
+A responsive portfolio website for **Odeyemi Oluwagbenga Stephen**, showcasing frontend skills, selected projects, and contact information.
 
-## Run locally
+[View the live portfolio](https://odeyemistephen-cloud.github.io/Frontend-Developer-Portfolio/) | [Browse the source](https://github.com/odeyemistephen-cloud/Frontend-Developer-Portfolio)
 
-Open `index.html` directly in a browser, or serve the directory with a static
-server:
+## Overview
+
+This single-page portfolio is built with HTML, CSS, and vanilla JavaScript. It presents an introduction, background, skills, project work, services, and contact options in a mobile-friendly layout.
+
+## Project Previews
+
+| G-FAC Solutions | MovieTube |
+| --- | --- |
+| ![G-FAC Solutions project preview](assets/images/gfac2.jpeg) | ![MovieTube project preview](assets/images/MovieTube.png) |
+
+| Fitness Project | Hotel Miranda |
+| --- | --- |
+| ![Fitness Project preview](assets/images/fitness.png) | ![Hotel Miranda project preview](assets/images/hotelproject.png) |
+
+## Features
+
+- Responsive sections and navigation for mobile, tablet, and desktop screens.
+- Mobile menu supports keyboard dismissal and closes after navigation.
+- Active section is reflected in the navigation while scrolling.
+- Accessibility support includes a skip link, visible keyboard focus, and reduced-motion preferences.
+- Project cards link to live demos and source repositories; the portfolio also links to a downloadable CV.
+- Contact options include email, LinkedIn, GitHub, and WhatsApp.
+
+## Technologies
+
+- HTML5
+- CSS3, media queries, and reduced-motion styles
+- Vanilla JavaScript, including `IntersectionObserver`
+- Python's built-in HTTP server for local preview (no package installation required)
+
+## Run Locally
+
+Clone the repository and start a local static server:
 
 ```powershell
+git clone https://github.com/odeyemistephen-cloud/Frontend-Developer-Portfolio.git
+cd Frontend-Developer-Portfolio
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open [http://localhost:8000](http://localhost:8000). You can also open `index.html` directly in a browser.
 
-## Publish globally
+## Deployment
 
-This project is a static website and can be published with GitHub Pages,
-Netlify, Vercel, or any static web host. Upload the repository contents and
-configure the host to serve `index.html` from the project root.
+The live site is published with GitHub Pages:
 
-## Files
+[odeyemistephen-cloud.github.io/Frontend-Developer-Portfolio](https://odeyemistephen-cloud.github.io/Frontend-Developer-Portfolio/)
 
-- `index.html` - semantic page structure and content
-- `css/style.css` - core visual design
-- `css/responsive.css` - responsive and reduced-motion behavior
-- `js/main.js` - navigation and current-year behavior
-- `assets/images` - local portfolio images
-- `assets/documents/cv.html` - source for the printable CV
+## Project Structure
+
+- `index.html` - semantic page content and sections
+- `css/style.css` - core visual styles
+- `css/responsive.css` - responsive layouts and reduced-motion behavior
+- `js/main.js` - mobile navigation, active section, and automatic copyright year
+- `assets/images/` - profile and project preview images
 - `assets/documents/odeyemi-oluwagbenga-stephen-cv.pdf` - downloadable CV
+- `assets/documents/cv.html` - printable CV source
+
+## Future Improvements
+
+- Replace the in-progress project placeholders with completed previews and case studies when those projects are ready to publish.
+- Add a dedicated screenshot and project write-up for each completed project.
+- Continue refining accessibility, performance, and responsive behavior as the portfolio grows.
+
+## Contact
+
+- Email: [odeyemistephen@gmail.com](mailto:odeyemistephen@gmail.com)
+- LinkedIn: [Odeyemi Stephen](https://www.linkedin.com/in/odeyemi-stephen-7b81a1188/)
+- GitHub: [odeyemistephen-cloud](https://github.com/odeyemistephen-cloud)
